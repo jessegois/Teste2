@@ -1,5 +1,7 @@
 --Use baalbek
 
+--Alteração 1
+
 SELECT distinct convert(date, execquery.last_execution_time) AS [Data], 
 execsql.text AS [Script] FROM sys.dm_exec_query_stats AS execquery
 CROSS APPLY sys.dm_exec_sql_text(execquery.sql_handle) AS execsql
